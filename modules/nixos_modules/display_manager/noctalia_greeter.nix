@@ -3,7 +3,7 @@
   inputs,
   ...
 }: {
-  flake.nixosModules.noctalia-greeter = {pkgs, ...}: {
+  flake.nixosModules.noctalia_greeter = {pkgs, ...}: {
     services.displayManager.noctalia-greeter = {
       enable = true;
       settings = {
