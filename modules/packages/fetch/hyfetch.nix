@@ -8,7 +8,12 @@
     packages.hyfetch = inputs.wrapper-modules.wrappers.hyfetch.wrap {
       inherit pkgs;
       package = pkgs.hyfetch;
-      runtimePkgs = [self'.packages.fastfetch];
+      runtimePkgs = [
+        {
+          data = self'.packages.fastfetch;
+          prefix = true;
+        }
+      ];
       settings = {
         preset = "lesbian";
         mode = "rgb";
@@ -19,7 +24,6 @@
           mode = "horizontal";
         };
         backend = "fastfetch";
-        args = ["--config" "${self'.packages.fastfetch}/fastfetch-settings.json"];
         distro = null;
         pride_month_disable = false;
         custom_ascii_path = null;

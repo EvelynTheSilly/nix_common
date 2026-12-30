@@ -4,6 +4,18 @@
     packages.fastfetch = inputs.wrapper-modules.wrappers.fastfetch.wrap {
       inherit pkgs;
       package = pkgs.fastfetch;
+      argv0type = cmd: let
+        binPath = pkgs.lib.escapeShellArg (pkgs.lib.getExe pkgs.fastfetch);
+      in ''
+        for _fastfetch_arg in "$@"; do
+          case "$_fastfetch_arg" in
+            -c|--config|-c=*|--config=*)
+              exec -a "$0" ${binPath} "$@"
+              ;;
+          esac
+        done
+        exec -a "$0" ${cmd}
+      '';
       settings = {
         modules = [
           {
