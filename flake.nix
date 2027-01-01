@@ -9,6 +9,11 @@
     wrapper-modules.url = "github:BirdeeHub/nix-wrapper-modules";
 
     catppuccin.url = "github:catppuccin/nix";
+
+    asahi = {
+      url = "github:nix-community/nixos-apple-silicon";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs:
