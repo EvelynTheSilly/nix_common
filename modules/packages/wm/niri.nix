@@ -110,7 +110,6 @@
         "${pkgs.lib.getExe self'.packages.alacritty}"
         "${pkgs.lib.getExe pkgs.vesktop}"
         "${pkgs.lib.getExe pkgs.firefox}"
-        "${pkgs.lib.getExe pkgs.steam}"
         "${pkgs.lib.getExe pkgs.prismlauncher}"
       ];
       prefer-no-csd = _: {};
