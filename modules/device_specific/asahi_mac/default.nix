@@ -31,9 +31,7 @@
         ./_hardware_configuration.nix
         self.nixosModules.apple_silicon
         self.nixosModules.audio
-        self.nixosModules.bluetooth
-        self.nixosModules.g502
-        self.nixosModules.moonlander
+        self.nixosModules.bluetooth   
         self.nixosModules.networking
 
         {
