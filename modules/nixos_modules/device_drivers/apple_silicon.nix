@@ -11,5 +11,7 @@
     hardware.asahi.enable = true;
 
     services.xserver.videoDrivers = ["fbdev"];
+
+    environment.sessionVariables.WLR_RENDERER_ALLOW_SOFTWARE = "1";
   };
 }
