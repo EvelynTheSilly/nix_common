@@ -4,7 +4,7 @@
   withSystem,
   ...
 }: {
-  flake.nixosConfigurations.asahi_mac = withSystem "aarch64-linux" ({
+  flake.nixosConfigurations.asahimac = withSystem "aarch64-linux" ({
     pkgs,
     self',
     ...
@@ -23,9 +23,9 @@
 
         self.nixosModules.sddm
 
-        self.nixosModules.niri
+        self.nixosModules.swayfx
 
-        self.nixosModules.limine_asahi
+        self.nixosModules.limine
 
         # devices
         ./_hardware_configuration.nix
@@ -37,7 +37,7 @@
         {
           nixpkgs.config.allowUnfree = true;
           nixpkgs.hostPlatform = "aarch64-linux";
-          networking.hostName = "asahi_mac";
+          networking.hostName = "asahimac";
           nix.settings.experimental-features = ["nix-command" "flakes"];
           system.stateVersion = "27.05";
         }

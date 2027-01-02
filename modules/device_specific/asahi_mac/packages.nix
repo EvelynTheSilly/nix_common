@@ -12,6 +12,8 @@
     security.polkit.enable = true;
     environment.systemPackages =
       (with pkgs; [
+        zed-editor
+        tealdeer
         vesktop
         opencode
         unzip
