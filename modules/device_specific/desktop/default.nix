@@ -27,7 +27,7 @@
 
         self.nixosModules.niri
 
-        self.nixosModules.limine
+        self.nixosModules.limine_secure_boot
 
         # devices
         ./_hardware_configuration.nix
