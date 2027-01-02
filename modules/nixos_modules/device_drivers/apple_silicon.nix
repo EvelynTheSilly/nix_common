@@ -9,5 +9,7 @@
     ];
 
     hardware.asahi.enable = true;
+
+    services.xserver.videoDrivers = ["fbdev"];
   };
 }
