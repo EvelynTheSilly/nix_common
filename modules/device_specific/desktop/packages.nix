@@ -12,6 +12,7 @@
     security.polkit.enable = true;
     environment.systemPackages =
       (with pkgs; [
+        tealdeer
         libreoffice
         vesktop
         opencode
